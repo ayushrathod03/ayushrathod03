@@ -8,6 +8,7 @@
 
 <p align="center">
   <a href="https://ayushrathod03.github.io/my-portfolio/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/rathodayush10/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=ayushrathod03&style=for-the-badge&color=58A6FF&label=Profile+Views" />
 </p>
 
@@ -36,7 +37,11 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| 🤟 **SignPath** | Real-time sign language learning web app with live hand tracking and feedback; results written up as an IEEE-format paper | MediaPipe · FastAPI · scikit-learn · JavaScript |
+| ⚖️ **[EvalForge](https://github.com/ayushrathod03/evalforge)** | LLM evaluation and regression-testing platform: versioned datasets, async parallel runs, automatic scoring and a pass/fail gate you can wire into CI | Java 21 · Spring Boot 3 · PostgreSQL · Flyway |
+| 🔗 **[Scalable URL Shortener](https://github.com/ayushrathod03/Scalable-URL-Shortener)** | Containerized shortener with Redis caching + Bloom filter, rate limiting, RabbitMQ click telemetry and Prometheus/Grafana monitoring | FastAPI · Redis · PostgreSQL · RabbitMQ · Docker |
+| 🛡️ **[Real-Time Fraud Detection](https://github.com/ayushrathod03/real-time-fraud-detection)** | Low-latency scoring service: multi-worker REST API serving an XGBoost model, with prediction and latency telemetry | FastAPI · XGBoost · SQLite |
+| 📄 **[Grounded RAG Doc Q&A](https://github.com/ayushrathod03/rag-doc-QA)** · [live demo](https://ayush-rag-doc.streamlit.app/) | Answers questions strictly from uploaded documents with inline citations, plus a Hit Rate@K / MRR retrieval benchmark | LangChain · FAISS · Gemini API · Streamlit |
+| 🤟 **[SignPath](https://github.com/ayushrathod03/asl-detection)** | Real-time sign language learning web app with live hand tracking and feedback; results written up as an IEEE-format paper | MediaPipe · FastAPI · scikit-learn · JavaScript |
 
 ---
 

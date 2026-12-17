@@ -45,6 +45,18 @@
 
 ---
 
+### 🏙️ My contributions as a city
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-rainbow.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-green-animate.svg" />
+    <img src="profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution city" />
+  </picture>
+</p>
+
+---
+
 ### 📊 GitHub stats
 
 <p align="center">
@@ -61,5 +73,13 @@
 </p>
 
 ---
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ayushrathod03/ayushrathod03/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ayushrathod03/ayushrathod03/output/github-snake.svg" />
+    <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/ayushrathod03/ayushrathod03/output/github-snake-dark.svg" />
+  </picture>
+</p>
 
 <p align="center"><i>"Make it work, make it right, make it fast."</i></p>
